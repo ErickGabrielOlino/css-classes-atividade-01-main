@@ -1,0 +1,23 @@
+/* Siga as orientações no arquivo README para concluir o exercício */
+
+.container {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background-color: greenyellow;
+    color: #ffa220;
+} .cabecalho{
+    background-color: #ffa0cf;
+    text-align: center;
+} .Titulo-Principal{
+    color:red;
+    font: bold;
+    font-size: 32px;
+} .sub{
+    color: red;
+} .conteudo{
+    background-color: #ffa0cf;
+    color: red;
+} .conteudo h1{
+    color: #e4005a;
+    font-size: 42px;
+}
